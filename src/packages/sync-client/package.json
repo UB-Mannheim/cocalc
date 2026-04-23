@@ -25,7 +25,7 @@
     "@cocalc/primus-responder": "^1.0.5",
     "@cocalc/sync": "workspace:*",
     "@cocalc/util": "workspace:*",
-    "cookie": "^1.0.0",
+    "cookie": "^1.1.1",
     "debug": "^4.4.0",
     "primus": "^8.0.9",
     "ws": "^8.18.0"
@@ -36,7 +36,7 @@
     "url": "https://github.com/sagemathinc/cocalc"
   },
   "devDependencies": {
-    "@types/cookie": "^0.6.0",
+    "@types/cookie": "^1.0.0",
     "@types/debug": "^4.1.12",
     "@types/jest": "^30.0.0",
     "@types/node": "^18.16.14",
